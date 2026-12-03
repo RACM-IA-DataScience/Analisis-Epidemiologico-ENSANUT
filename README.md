@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="RACM — Análisis Epidemiológico: Microdatos ENSANUT México" width="100%" />
+</p>
+
 # 📊 Análisis Epidemiológico Poblacional: Consumo de Azúcar y Obesidad en México (Microdatos ENSANUT)
 
 [![Python Version](https://img.shields.io/badge/Python-3.10%2B-blue.svg?logo=python&logoColor=white)](https://www.python.org/)
